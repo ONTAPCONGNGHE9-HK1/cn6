@@ -550,7 +550,7 @@ function luu() { if (CHUP) return; try { localStorage.setItem(KEY, JSON.stringif
 function hsd(ma) { return DB.hs[ma] || (DB.hs[ma] = { st: {}, xong: {}, log: [], kiem: [] }); }
 const LOP = ["6/10", "6/11", "6/12"];
 /* Đường dẫn ứng dụng web Apps Script của cô (…/exec). Để trống = app không gửi gì ra mạng. Xem thu-ket-qua/HUONG-DAN-NHAN-KET-QUA.md */
-const GUI_VE = "";
+const GUI_VE = "https://script.google.com/macros/s/AKfycbxKuXqGJEgGftXP9Ftr9i0H7GMnZUSYZudMXKMDlv1X_BkG48LHXWXdIQHRai0CqBSVFw/exec";
 /* Khoá mỗi em = "lớp-mã", ví dụ "6/10-HS07" (dữ liệu cũ chỉ có "HS07" thì lớp để trống) */
 function tach(k) { const i = String(k).indexOf("-"); return i < 0 ? ["", k] : [k.slice(0, i), k.slice(i + 1)]; }
 function tenMa(k) { const [l, m] = tach(k); return l ? m + " · Lớp " + l : m; }
